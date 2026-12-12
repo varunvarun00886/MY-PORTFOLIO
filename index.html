@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Udaygopikunte's CSE student portfolio.">
+<title>Udaygopikunte | CSE Portfolio</title>
+<style>
+:root{--navy:#102a43;--blue:#2563eb;--pale:#eff6ff;--ink:#243b53;--muted:#52677d;--line:#dbe5f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7faff;color:var(--ink);font:16px/1.65 "Segoe UI",Arial,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #f59e0b;outline-offset:4px}
+header{position:sticky;top:0;background:#fffffff2;border-bottom:1px solid var(--line);z-index:5}
+.nav,main{width:min(1050px,calc(100% - 40px));margin:auto}.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:800;color:var(--navy);font-size:1.15rem}nav{display:flex;flex-wrap:wrap;gap:18px}nav a{color:var(--ink);font-weight:650}
+.hero{margin:38px 0 56px;padding:clamp(38px,7vw,72px);border-radius:24px;color:white;background:linear-gradient(130deg,#102a43,#174b91 58%,#2563eb);box-shadow:0 18px 42px #2563eb29}
+.eyebrow{color:#dbeafe;font-size:.82rem;font-weight:750;letter-spacing:.1em;text-transform:uppercase}h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.1;margin:0}.hero p:not(.eyebrow){max-width:680px;color:#e7f0ff;font-size:1.08rem}
+.button{display:inline-block;margin-top:12px;padding:11px 18px;border-radius:9px;background:white;color:var(--navy);font-weight:750}
+section{margin:0 0 56px;scroll-margin-top:85px}.kicker{color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}h2{color:var(--navy);font-size:clamp(1.7rem,4vw,2.1rem);margin:0 0 17px}.intro{max-width:780px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{display:flex;flex-direction:column;padding:23px;min-height:200px;background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 30px #102a4314;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px #102a4320}.number{display:grid;place-items:center;width:34px;height:34px;margin-bottom:13px;border-radius:10px;background:var(--pale);color:var(--blue);font-weight:800}
+.card h3{margin:0 0 8px;color:var(--navy);font-size:1.1rem}.card p{margin:0 0 14px;color:var(--muted);font-size:.96rem}.card a{margin-top:auto;font-weight:700}.card a+a{margin-top:8px}
+.skills{display:flex;flex-wrap:wrap;gap:10px}.skill{padding:8px 14px;border:1px solid #d7e5ff;border-radius:999px;background:var(--pale);color:#1e40af;font-weight:700}
+.goal,.contact{padding:22px 25px;border-radius:12px;background:var(--pale);border-left:5px solid var(--blue)}.contact{background:white;border:1px solid var(--line)}
+footer{margin-top:65px;padding:24px 20px;background:white;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:.9rem}
+@media(max-width:700px){.nav{width:calc(100% - 32px);padding:13px 0;align-items:flex-start;flex-direction:column;gap:8px}nav{gap:10px 16px}main{width:calc(100% - 32px)}.hero{margin:25px 0 44px;border-radius:19px}.grid{grid-template-columns:1fr}section{margin-bottom:45px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="nav"><a class="brand" href="#home">Udaygopikunte</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#goals">Goals</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero" id="home"><p class="eyebrow">B.Tech CSE · REVA University · 3rd Semester</p><h1>Hello, I'm Uday.</h1><p>I am a Computer Science and Engineering student interested in programming, web development, and technology. I enjoy exploring new technologies, developing projects, and improving my technical skills through practical learning.</p><a class="button" href="#projects">Explore My Projects</a></section>
+<section id="about"><p class="kicker">Introduction</p><h2>About Me</h2><p class="intro">I am a CSE student building my knowledge through programming practice and hands-on academic projects. This portfolio brings together selected work from my learning journey and the skills I am developing.</p></section>
+<section id="projects"><p class="kicker">Selected work</p><h2>Projects</h2><div class="grid">
+<article class="card"><span class="number">01</span><h3>IPL 2026 Ticket Booking Website</h3><p>A webpage presenting IPL matches, teams, venues, ticket prices, booking options, and guidelines using HTML and CSS.</p><a href="https://github.com/Udaygopikunte/web-development-activity.1" target="_blank" rel="noopener noreferrer">View HTML activity ↗</a><a href="https://github.com/Udaygopikunte/web-development-activity.2" target="_blank" rel="noopener noreferrer">View CSS activity ↗</a></article>
+<article class="card"><span class="number">02</span><h3>2D Graphics Editor</h3><p>An advanced C programming mini-project focused on a 2D graphics editor.</p><a href="https://github.com/Udaygopikunte/advance-c-program-mini-project" target="_blank" rel="noopener noreferrer">View project repository ↗</a></article>
+<article class="card"><span class="number">03</span><h3>Python Mini Project</h3><p>A Python mini-project created to practise programming concepts.</p><a href="https://github.com/Udaygopikunte/mini-project-for-python" target="_blank" rel="noopener noreferrer">View project repository ↗</a></article>
+<article class="card"><span class="number">04</span><h3>LeetCode Solutions</h3><p>A GitHub repository for C programming practice and problem-solving.</p><a href="https://github.com/Udaygopikunte/-leetcode-solutions" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+<article class="card"><span class="number">05</span><h3>Community Connect</h3><p>A project repository using JavaScript.</p><a href="https://github.com/Udaygopikunte/community-connect-" target="_blank" rel="noopener noreferrer">View project repository ↗</a></article>
+<article class="card"><span class="number">06</span><h3>Portfolio Building</h3><p>GitHub repositories documenting portfolio-building activities and learning progress.</p><a href="https://github.com/Udaygopikunte/R25EF296" target="_blank" rel="noopener noreferrer">View portfolio repository ↗</a></article>
+</div></section>
+<section id="skills"><p class="kicker">Tools and technologies</p><h2>Technical Skills</h2><div class="skills"><span class="skill">C</span><span class="skill">Python</span><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">Git</span><span class="skill">GitHub</span></div></section>
+<section id="goals"><p class="kicker">Looking ahead</p><h2>Learning Goals</h2><div class="goal">My goal is to strengthen my programming fundamentals, improve my problem-solving abilities, explore web development, and gain practical experience by building more software projects.</div></section>
+<section id="contact"><p class="kicker">Connect</p><h2>Contact</h2><div class="contact">Explore my coding activities and projects on my <a href="https://github.com/Udaygopikunte" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a>.</div></section>
+</main><footer>© 2026 Udaygopikunte · Student Portfolio</footer>
+</body></html>
